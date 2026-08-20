@@ -1,0 +1,93 @@
+﻿@{
+    ViewData["Title"] = "Trang chủ";
+}
+
+<!-- Banner Microsoft Azure Carousel -->
+<div id="azureCarousel" class="carousel slide mb-4 position-relative" data-bs-ride="carousel" style="background-color: #0f4c81; color: white;">
+    <div class="carousel-inner py-5">
+        <div class="carousel-item active text-center pb-4">
+            <div class="d-flex justify-content-center align-items-center gap-4 mb-4">
+                <h2 class="display-5 fw-normal mb-0 me-3" style="border-right: 2px solid rgba(255,255,255,0.3); padding-right: 25px;">Microsoft Azure</h2>
+                <div class="d-flex align-items-center gap-3">
+                    <img src="https://img.icons8.com/color/48/azure-1.png" alt="Azure Logo" style="width: 45px;" />
+                    <img src="https://img.icons8.com/color/48/net-framework.png" alt="Dev Logo" style="width: 45px;" />
+                    <div class="bg-success text-white fw-bold d-flex align-items-center justify-content-center rounded" style="width: 42px; height: 42px; font-size: 14px;">DB</div>
+                    <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" alt="App Logo" style="width: 45px;" />
+                </div>
+            </div>
+            <p class="mb-3 fs-6">
+                Learn how Microsoft's Azure cloud platform allows you to build, deploy, and
+                <br />
+                scale web apps. <a href="#" class="btn btn-light btn-sm ms-1 px-3" style="font-size: 12px; vertical-align: baseline;">Learn More</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- 3 Nút chấm tròn căn giữa phía dưới -->
+    <div class="carousel-indicators mb-2" style="position: relative; bottom: 0;">
+        <button type="button" data-bs-target="#azureCarousel" data-bs-slide-to="0" class="rounded-circle" style="width: 10px; height: 10px; margin: 0 4px;" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#azureCarousel" data-bs-slide-to="1" class="rounded-circle" style="width: 10px; height: 10px; margin: 0 4px;" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#azureCarousel" data-bs-slide-to="2" class="active rounded-circle" style="width: 10px; height: 10px; margin: 0 4px;" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Mũi tên chuyển slide sang 2 bên -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#azureCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#azureCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+
+<!-- Danh sách sản phẩm -->
+<div class="container px-0 mt-4">
+    <h4 class="text-dark mb-3 fw-normal" style="font-size: 22px;">Danh sách sản phẩm</h4>
+    <div class="row row-cols-1 row-cols-md-4 g-3">
+        <!-- Product 1 -->
+        <div class="col">
+            <div class="card h-100 rounded-0 border text-center p-2" style="border-color: #e0e0e0 !important;">
+                <div class="d-flex align-items-center justify-content-center" style="height: 220px;">
+                    <img src="~/images/product1.jpg" class="img-fluid" alt="Product Name 1" style="max-height: 200px; object-fit: contain;" />
+                </div>
+                <div class="card-footer bg-transparent border-top-0 pt-3 pb-2">
+                    <p class="card-text text-secondary mb-0" style="font-size: 15px;">Product Name 1</p>
+                </div>
+            </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="col">
+            <div class="card h-100 rounded-0 border text-center p-2" style="border-color: #e0e0e0 !important;">
+                <div class="d-flex align-items-center justify-content-center" style="height: 220px;">
+                    <img src="~/images/product2.jpg" class="img-fluid" alt="Product Name 2" style="max-height: 200px; object-fit: contain;" />
+                </div>
+                <div class="card-footer bg-transparent border-top-0 pt-3 pb-2">
+                    <p class="card-text text-secondary mb-0" style="font-size: 15px;">Product Name 2</p>
+                </div>
+            </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="col">
+            <div class="card h-100 rounded-0 border text-center p-2" style="border-color: #e0e0e0 !important;">
+                <div class="d-flex align-items-center justify-content-center" style="height: 220px;">
+                    <img src="~/images/product3.jpg" class="card-img-top img-fluid" alt="Product Name 3" style="max-height: 200px; object-fit: contain;" />
+                </div>
+                <div class="card-footer bg-transparent border-top-0 pt-3 pb-2">
+                    <p class="card-text text-secondary mb-0" style="font-size: 15px;">Product Name 3</p>
+                </div>
+            </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="col">
+            <div class="card h-100 rounded-0 border text-center p-2" style="border-color: #e0e0e0 !important;">
+                <div class="d-flex align-items-center justify-content-center" style="height: 220px;">
+                    <img src="~/images/product4.jpg" class="card-img-top img-fluid" alt="Product Name 4" style="max-height: 200px; object-fit: contain;" />
+                </div>
+                <div class="card-footer bg-transparent border-top-0 pt-3 pb-2">
+                    <p class="card-text text-secondary mb-0" style="font-size: 15px;">Product Name 4</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
